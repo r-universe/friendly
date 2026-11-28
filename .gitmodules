@@ -41,6 +41,9 @@
 [submodule "ggmosaic2"]
 	path = ggmosaic2
 	url = https://github.com/friendly/ggmosaic2
+[submodule "ggsprings"]
+	path = ggsprings
+	url = https://github.com/friendly/ggsprings
 [submodule "heplots"]
 	path = heplots
 	url = https://github.com/friendly/heplots
