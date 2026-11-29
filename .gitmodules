@@ -50,6 +50,9 @@
 [submodule "matlib"]
 	path = matlib
 	url = https://github.com/friendly/matlib
+[submodule "milestoneR"]
+	path = milestoneR
+	url = https://github.com/friendly/milestoneR
 [submodule "mvinfluence"]
 	path = mvinfluence
 	url = https://github.com/friendly/mvinfluence
